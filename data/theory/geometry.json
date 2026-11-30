@@ -1,0 +1,142 @@
+[
+  {
+    "id": "geometry-1",
+    "subjectId": "geometry",
+    "ticketNumber": 1,
+    "title": "Билет 1. Векторы. Линейные операции над векторами",
+    "content": ""
+  },
+  {
+    "id": "geometry-2",
+    "subjectId": "geometry",
+    "ticketNumber": 2,
+    "title": "Билет 2. Базис и координаты. Коллинеарность и компланарность",
+    "content": ""
+  },
+  {
+    "id": "geometry-3",
+    "subjectId": "geometry",
+    "ticketNumber": 3,
+    "title": "Билет 3. Скалярное произведение. Проекция вектора",
+    "content": ""
+  },
+  {
+    "id": "geometry-4",
+    "subjectId": "geometry",
+    "ticketNumber": 4,
+    "title": "Билет 4. Векторное произведение",
+    "content": ""
+  },
+  {
+    "id": "geometry-5",
+    "subjectId": "geometry",
+    "ticketNumber": 5,
+    "title": "Билет 5. Смешанное произведение. Объём",
+    "content": ""
+  },
+  {
+    "id": "geometry-6",
+    "subjectId": "geometry",
+    "ticketNumber": 6,
+    "title": "Билет 6. Прямая на плоскости: виды уравнений",
+    "content": ""
+  },
+  {
+    "id": "geometry-7",
+    "subjectId": "geometry",
+    "ticketNumber": 7,
+    "title": "Билет 7. Взаимное расположение прямых на плоскости. Угол и расстояние от точки до прямой",
+    "content": ""
+  },
+  {
+    "id": "geometry-8",
+    "subjectId": "geometry",
+    "ticketNumber": 8,
+    "title": "Билет 8. Плоскость: виды уравнений",
+    "content": ""
+  },
+  {
+    "id": "geometry-9",
+    "subjectId": "geometry",
+    "ticketNumber": 9,
+    "title": "Билет 9. Взаимное расположение плоскостей",
+    "content": ""
+  },
+  {
+    "id": "geometry-10",
+    "subjectId": "geometry",
+    "ticketNumber": 10,
+    "title": "Билет 10. Прямая в пространстве",
+    "content": ""
+  },
+  {
+    "id": "geometry-11",
+    "subjectId": "geometry",
+    "ticketNumber": 11,
+    "title": "Билет 11. Взаимное расположение прямых в пространстве",
+    "content": ""
+  },
+  {
+    "id": "geometry-12",
+    "subjectId": "geometry",
+    "ticketNumber": 12,
+    "title": "Билет 12. Взаимное расположение прямой и плоскости",
+    "content": ""
+  },
+  {
+    "id": "geometry-13",
+    "subjectId": "geometry",
+    "ticketNumber": 13,
+    "title": "Билет 13. Расстояния: точка–плоскость, точка–прямая, скрещивающиеся прямые",
+    "content": ""
+  },
+  {
+    "id": "geometry-14",
+    "subjectId": "geometry",
+    "ticketNumber": 14,
+    "title": "Билет 14. Окружность",
+    "content": ""
+  },
+  {
+    "id": "geometry-15",
+    "subjectId": "geometry",
+    "ticketNumber": 15,
+    "title": "Билет 15. Эллипс",
+    "content": ""
+  },
+  {
+    "id": "geometry-16",
+    "subjectId": "geometry",
+    "ticketNumber": 16,
+    "title": "Билет 16. Гипербола",
+    "content": ""
+  },
+  {
+    "id": "geometry-17",
+    "subjectId": "geometry",
+    "ticketNumber": 17,
+    "title": "Билет 17. Парабола",
+    "content": ""
+  },
+  {
+    "id": "geometry-18",
+    "subjectId": "geometry",
+    "ticketNumber": 18,
+    "title": "Билет 18. Общее уравнение кривой второго порядка и приведение к каноническому виду",
+    "content": ""
+  },
+  {
+    "id": "geometry-19",
+    "subjectId": "geometry",
+    "ticketNumber": 19,
+    "title": "Билет 19. Поверхности второго порядка",
+    "content": ""
+  },
+  {
+    "id": "geometry-20",
+    "subjectId": "geometry",
+    "ticketNumber": 20,
+    "title": "Билет 20. Полярная система координат",
+    "content": ""
+  }
+]

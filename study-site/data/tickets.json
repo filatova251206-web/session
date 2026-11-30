@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "math-1",
+    "subjectId": "math",
+    "number": 1,
+    "topic": "Числа",
+    "questions": [
+      "Множество рациональных чисел и аксиоматическая модель множества действительных чисел."
+    ]
+  },
+  {
+    "id": "math-2",
+    "subjectId": "math",
+    "number": 2,
+    "topic": "Числа",
+    "questions": [
+      "Множество действительных чисел как множество бесконечных десятичных дробей. Отношение равенства и неравенства. Абсолютная величина действительных чисел."
+    ]
+  },
+  {
+    "id": "math-3",
+    "subjectId": "math",
+    "number": 3,
+    "topic": "Числа",
+    "questions": [
+      "Ограниченные множества, точная верхняя и точная нижняя грани числовых множеств. Теорема о существовании точной верхней и нижней грани непустого числового множества."
+    ]
+  },
+  {
+    "id": "math-4",
+    "subjectId": "math",
+    "number": 4,
+    "topic": "Последовательности",
+    "questions": [
+      "Числовая последовательность. Бесконечно малые последовательности и их основные свойства."
+    ]
+  },
+  {
+    "id": "math-5",
+    "subjectId": "math",
+    "number": 5,
+    "topic": "Последовательности",
+    "questions": [
+      "Числовая последовательность и её предел. Единственность предела числовой последовательности."
+    ]
+  },
+  {
+    "id": "math-6",
+    "subjectId": "math",
+    "number": 6,
+    "topic": "Последовательности",
+    "questions": [
+      "Основные свойства предела (арифметические операции над пределами)."
+    ]
+  },
+  {
+    "id": "math-7",
+    "subjectId": "math",
+    "number": 7,
+    "topic": "Последовательности",
+    "questions": [
+      "Предельные переходы в неравенствах."
+    ]
+  },
+  {
+    "id": "math-8",
+    "subjectId": "math",
+    "number": 8,
+    "topic": "Последовательности",
+    "questions": [
+      "Монотонные последовательности. Теорема Вейерштрасса."
+    ]
+  },
+  {
+    "id": "math-9",
+    "subjectId": "math",
+    "number": 9,
+    "topic": "Последовательности",
+    "questions": [
+      "Число e."
+    ]
+  },
+  {
+    "id": "math-10",
+    "subjectId": "math",
+    "number": 10,
+    "topic": "Последовательности",
+    "questions": [
+      "Лемма о вложенных промежутках."
+    ]
+  },
+  {
+    "id": "math-11",
+    "subjectId": "math",
+    "number": 11,
+    "topic": "Последовательности",
+    "questions": [
+      "Подпоследовательности. Теорема Больцано–Вейерштрасса о подпоследовательности ограниченной последовательности."
+    ]
+  },
+  {
+    "id": "math-12",
+    "subjectId": "math",
+    "number": 12,
+    "topic": "Последовательности",
+    "questions": [
+      "Критерий Коши сходимости числовой последовательности."
+    ]
+  },
+  {
+    "id": "math-13",
+    "subjectId": "math",
+    "number": 13,
+    "topic": "Последовательности",
+    "questions": [
+      "Бесконечно большие последовательности. Их основные свойства. Бесконечный предел."
+    ]
+  },
+  {
+    "id": "math-14",
+    "subjectId": "math",
+    "number": 14,
+    "topic": "Предел функции",
+    "questions": [
+      "Определение предела функции в точке в смысле Гейне. Односторонние пределы."
+    ]
+  },
+  {
+    "id": "math-15",
+    "subjectId": "math",
+    "number": 15,
+    "topic": "Предел функции",
+    "questions": [
+      "Основные свойства предела функции в точке."
+    ]
+  },
+  {
+    "id": "math-16",
+    "subjectId": "math",
+    "number": 16,
+    "topic": "Предел функции",
+    "questions": [
+      "Первый замечательный предел."
+    ]
+  },
+  {
+    "id": "math-17",
+    "subjectId": "math",
+    "number": 17,
+    "topic": "Предел функции",
+    "questions": [
+      "Теорема о существовании предела сложной функции."
+    ]
+  },
+  {
+    "id": "math-18",
+    "subjectId": "math",
+    "number": 18,
+    "topic": "Предел функции",
+    "questions": [
+      "Односторонние пределы монотонных функций."
+    ]
+  },
+  {
+    "id": "math-19",
+    "subjectId": "math",
+    "number": 19,
+    "topic": "Предел функции",
+    "questions": [
+      "Сравнение функций. O-символика."
+    ]
+  },
+  {
+    "id": "math-20",
+    "subjectId": "math",
+    "number": 20,
+    "topic": "Непрерывность",
+    "questions": [
+      "Непрерывность функции в точке. Точки разрыва. Классификация разрывов."
+    ]
+  },
+  {
+    "id": "math-21",
+    "subjectId": "math",
+    "number": 21,
+    "topic": "Непрерывность",
+    "questions": [
+      "Непрерывность суммы, произведения и частного непрерывных функций. Непрерывность сложной функции. Примеры."
+    ]
+  },
+  {
+    "id": "math-22",
+    "subjectId": "math",
+    "number": 22,
+    "topic": "Непрерывность",
+    "questions": [
+      "Теорема Вейерштрасса о наибольшем и наименьшем значениях функции."
+    ]
+  },
+  {
+    "id": "math-23",
+    "subjectId": "math",
+    "number": 23,
+    "topic": "Непрерывность",
+    "questions": [
+      "Теорема Коши о промежуточных значениях непрерывной функции. Следствия."
+    ]
+  },
+  {
+    "id": "math-24",
+    "subjectId": "math",
+    "number": 24,
+    "topic": "Непрерывность",
+    "questions": [
+      "Теоремы об обратных функциях (существование и непрерывность)."
+    ]
+  },
+  {
+    "id": "math-25",
+    "subjectId": "math",
+    "number": 25,
+    "topic": "Непрерывность",
+    "questions": [
+      "Непрерывность основных элементарных функций."
+    ]
+  },
+  {
+    "id": "math-26",
+    "subjectId": "math",
+    "number": 26,
+    "topic": "Непрерывность",
+    "questions": [
+      "Другие замечательные пределы."
+    ]
+  },
+  {
+    "id": "math-27",
+    "subjectId": "math",
+    "number": 27,
+    "topic": "Непрерывность",
+    "questions": [
+      "Равномерная непрерывность. Теорема Кантора."
+    ]
+  },
+  {
+    "id": "math-28",
+    "subjectId": "math",
+    "number": 28,
+    "topic": "Производная",
+    "questions": [
+      "Определение производной. Односторонние производные. Производные основных элементарных функций."
+    ]
+  },
+  {
+    "id": "math-29",
+    "subjectId": "math",
+    "number": 29,
+    "topic": "Производная",
+    "questions": [
+      "Дифференцируемая функция. Дифференциал функции и его связь с производной. Непрерывность дифференцируемой функции."
+    ]
+  },
+  {
+    "id": "math-30",
+    "subjectId": "math",
+    "number": 30,
+    "topic": "Производная",
+    "questions": [
+      "Геометрический и механический смысл производной."
+    ]
+  },
+  {
+    "id": "math-31",
+    "subjectId": "math",
+    "number": 31,
+    "topic": "Производная",
+    "questions": [
+      "Правила вычисления производных."
+    ]
+  },
+  {
+    "id": "math-32",
+    "subjectId": "math",
+    "number": 32,
+    "topic": "Производная",
+    "questions": [
+      "Производная обратной функции."
+    ]
+  },
+  {
+    "id": "math-33",
+    "subjectId": "math",
+    "number": 33,
+    "topic": "Производная",
+    "questions": [
+      "Производная и дифференциал сложной функции."
+    ]
+  },
+  {
+    "id": "math-34",
+    "subjectId": "math",
+    "number": 34,
+    "topic": "Производная",
+    "questions": [
+      "Производные высших порядков."
+    ]
+  },
+  {
+    "id": "math-35",
+    "subjectId": "math",
+    "number": 35,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Теоремы Ферма и Ролля. Контрпримеры."
+    ]
+  },
+  {
+    "id": "math-36",
+    "subjectId": "math",
+    "number": 36,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Теоремы Лагранжа и Коши."
+    ]
+  },
+  {
+    "id": "math-37",
+    "subjectId": "math",
+    "number": 37,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Правило Лопиталя для неопределённости 0/0."
+    ]
+  },
+  {
+    "id": "math-38",
+    "subjectId": "math",
+    "number": 38,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Правило Лопиталя для неопределённости ∞/∞."
+    ]
+  },
+  {
+    "id": "math-39",
+    "subjectId": "math",
+    "number": 39,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Формула Тейлора."
+    ]
+  },
+  {
+    "id": "math-40",
+    "subjectId": "math",
+    "number": 40,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Многочлен Тейлора — многочлен наилучшего приближения."
+    ]
+  },
+  {
+    "id": "math-41",
+    "subjectId": "math",
+    "number": 41,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Различные формы остаточного члена формулы Тейлора."
+    ]
+  },
+  {
+    "id": "math-42",
+    "subjectId": "math",
+    "number": 42,
+    "topic": "Теоремы и Тейлор",
+    "questions": [
+      "Многочлены Тейлора для некоторых элементарных функций."
+    ]
+  },
+  {
+    "id": "math-43",
+    "subjectId": "math",
+    "number": 43,
+    "topic": "Исследование функций",
+    "questions": [
+      "Критерий монотонности функции. Экстремумы. Необходимые условия экстремума."
+    ]
+  },
+  {
+    "id": "math-44",
+    "subjectId": "math",
+    "number": 44,
+    "topic": "Исследование функций",
+    "questions": [
+      "Достаточные условия экстремума. Примеры."
+    ]
+  },
+  {
+    "id": "math-45",
+    "subjectId": "math",
+    "number": 45,
+    "topic": "Исследование функций",
+    "questions": [
+      "Исследование функций на экстремум с помощью производных высших порядков."
+    ]
+  },
+  {
+    "id": "math-46",
+    "subjectId": "math",
+    "number": 46,
+    "topic": "Исследование функций",
+    "questions": [
+      "Выпуклость и вогнутость функции. Достаточные условия выпуклости."
+    ]
+  },
+  {
+    "id": "math-47",
+    "subjectId": "math",
+    "number": 47,
+    "topic": "Исследование функций",
+    "questions": [
+      "Необходимые условия точки перегиба. Достаточные условия точки перегиба."
+    ]
+  },
+  {
+    "id": "math-48",
+    "subjectId": "math",
+    "number": 48,
+    "topic": "Исследование функций",
+    "questions": [
+      "Графики выпуклых и вогнутых функций и касательная."
+    ]
+  },
+  {
+    "id": "math-49",
+    "subjectId": "math",
+    "number": 49,
+    "topic": "Исследование функций",
+    "questions": [
+      "Асимптоты."
+    ]
+  },
+  {
+    "id": "math-50",
+    "subjectId": "math",
+    "number": 50,
+    "topic": "Исследование функций",
+    "questions": [
+      "Общая схема исследования и построения графиков функций."
+    ]
+  },
+  {
+    "id": "geometry-1",
+    "subjectId": "geometry",
+    "number": 1,
+    "topic": "Векторы",
+    "questions": [
+      "Векторы. Линейные операции над векторами."
+    ]
+  },
+  {
+    "id": "geometry-2",
+    "subjectId": "geometry",
+    "number": 2,
+    "topic": "Векторы",
+    "questions": [
+      "Базис и координаты. Коллинеарность и компланарность."
+    ]
+  },
+  {
+    "id": "geometry-3",
+    "subjectId": "geometry",
+    "number": 3,
+    "topic": "Векторы",
+    "questions": [
+      "Скалярное произведение. Проекция вектора."
+    ]
+  },
+  {
+    "id": "geometry-4",
+    "subjectId": "geometry",
+    "number": 4,
+    "topic": "Векторы",
+    "questions": [
+      "Векторное произведение."
+    ]
+  },
+  {
+    "id": "geometry-5",
+    "subjectId": "geometry",
+    "number": 5,
+    "topic": "Векторы",
+    "questions": [
+      "Смешанное произведение. Объём."
+    ]
+  },
+  {
+    "id": "geometry-6",
+    "subjectId": "geometry",
+    "number": 6,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Прямая на плоскости: виды уравнений."
+    ]
+  },
+  {
+    "id": "geometry-7",
+    "subjectId": "geometry",
+    "number": 7,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Взаимное расположение прямых на плоскости. Угол и расстояние от точки до прямой."
+    ]
+  },
+  {
+    "id": "geometry-8",
+    "subjectId": "geometry",
+    "number": 8,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Плоскость: виды уравнений."
+    ]
+  },
+  {
+    "id": "geometry-9",
+    "subjectId": "geometry",
+    "number": 9,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Взаимное расположение плоскостей."
+    ]
+  },
+  {
+    "id": "geometry-10",
+    "subjectId": "geometry",
+    "number": 10,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Прямая в пространстве."
+    ]
+  },
+  {
+    "id": "geometry-11",
+    "subjectId": "geometry",
+    "number": 11,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Взаимное расположение прямых в пространстве."
+    ]
+  },
+  {
+    "id": "geometry-12",
+    "subjectId": "geometry",
+    "number": 12,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Взаимное расположение прямой и плоскости."
+    ]
+  },
+  {
+    "id": "geometry-13",
+    "subjectId": "geometry",
+    "number": 13,
+    "topic": "Прямые и плоскости",
+    "questions": [
+      "Расстояния: точка–плоскость, точка–прямая, скрещивающиеся прямые."
+    ]
+  },
+  {
+    "id": "geometry-14",
+    "subjectId": "geometry",
+    "number": 14,
+    "topic": "Кривые второго порядка",
+    "questions": [
+      "Окружность."
+    ]
+  },
+  {
+    "id": "geometry-15",
+    "subjectId": "geometry",
+    "number": 15,
+    "topic": "Кривые второго порядка",
+    "questions": [
+      "Эллипс."
+    ]
+  },
+  {
+    "id": "geometry-16",
+    "subjectId": "geometry",
+    "number": 16,
+    "topic": "Кривые второго порядка",
+    "questions": [
+      "Гипербола."
+    ]
+  },
+  {
+    "id": "geometry-17",
+    "subjectId": "geometry",
+    "number": 17,
+    "topic": "Кривые второго порядка",
+    "questions": [
+      "Парабола."
+    ]
+  },
+  {
+    "id": "geometry-18",
+    "subjectId": "geometry",
+    "number": 18,
+    "topic": "Кривые второго порядка",
+    "questions": [
+      "Общее уравнение кривой второго порядка и приведение к каноническому виду."
+    ]
+  },
+  {
+    "id": "geometry-19",
+    "subjectId": "geometry",
+    "number": 19,
+    "topic": "Кривые второго порядка",
+    "questions": [
+      "Поверхности второго порядка."
+    ]
+  },
+  {
+    "id": "geometry-20",
+    "subjectId": "geometry",
+    "number": 20,
+    "topic": "Координаты",
+    "questions": [
+      "Полярная система координат."
+    ]
+  },
+  {
+    "id": "programming-1",
+    "subjectId": "programming",
+    "number": 1,
+    "topic": "Алгоритм и язык",
+    "questions": [
+      "Понятие алгоритма и его свойства. Способы записи алгоритма."
+    ]
+  },
+  {
+    "id": "programming-2",
+    "subjectId": "programming",
+    "number": 2,
+    "topic": "Алгоритм и язык",
+    "questions": [
+      "Языки программирования. Компиляция и интерпретация."
+    ]
+  },
+  {
+    "id": "programming-3",
+    "subjectId": "programming",
+    "number": 3,
+    "topic": "Данные и выражения",
+    "questions": [
+      "Типы данных. Переменные и константы."
+    ]
+  },
+  {
+    "id": "programming-4",
+    "subjectId": "programming",
+    "number": 4,
+    "topic": "Данные и выражения",
+    "questions": [
+      "Операции и выражения. Приоритет операций."
+    ]
+  },
+  {
+    "id": "programming-5",
+    "subjectId": "programming",
+    "number": 5,
+    "topic": "Управление",
+    "questions": [
+      "Ветвление: условный оператор и выбор."
+    ]
+  },
+  {
+    "id": "programming-6",
+    "subjectId": "programming",
+    "number": 6,
+    "topic": "Управление",
+    "questions": [
+      "Циклы: с предусловием, с постусловием и со счётчиком."
+    ]
+  },
+  {
+    "id": "programming-7",
+    "subjectId": "programming",
+    "number": 7,
+    "topic": "Функции и рекурсия",
+    "questions": [
+      "Функции: параметры, возврат значения, область видимости."
+    ]
+  },
+  {
+    "id": "programming-8",
+    "subjectId": "programming",
+    "number": 8,
+    "topic": "Структуры данных",
+    "questions": [
+      "Массивы: объявление, индекс, обход."
+    ]
+  },
+  {
+    "id": "programming-9",
+    "subjectId": "programming",
+    "number": 9,
+    "topic": "Структуры данных",
+    "questions": [
+      "Строки и основные операции над ними."
+    ]
+  },
+  {
+    "id": "programming-10",
+    "subjectId": "programming",
+    "number": 10,
+    "topic": "Функции и рекурсия",
+    "questions": [
+      "Рекурсия. База рекурсии и глубина вызовов."
+    ]
+  },
+  {
+    "id": "programming-11",
+    "subjectId": "programming",
+    "number": 11,
+    "topic": "Алгоритмы и отладка",
+    "questions": [
+      "Линейный поиск, двоичный поиск, сортировка пузырьком."
+    ]
+  },
+  {
+    "id": "programming-12",
+    "subjectId": "programming",
+    "number": 12,
+    "topic": "Алгоритмы и отладка",
+    "questions": [
+      "Сложность алгоритма. Оценки O, Θ, Ω на примерах."
+    ]
+  },
+  {
+    "id": "programming-13",
+    "subjectId": "programming",
+    "number": 13,
+    "topic": "Структуры данных",
+    "questions": [
+      "Записи и составные типы."
+    ]
+  },
+  {
+    "id": "programming-14",
+    "subjectId": "programming",
+    "number": 14,
+    "topic": "Структуры данных",
+    "questions": [
+      "Файлы: открытие, чтение, запись, закрытие."
+    ]
+  },
+  {
+    "id": "programming-15",
+    "subjectId": "programming",
+    "number": 15,
+    "topic": "Алгоритмы и отладка",
+    "questions": [
+      "Ошибки: синтаксические, времени выполнения, логические. Отладка."
+    ]
+  },
+  {
+    "id": "programming-16",
+    "subjectId": "programming",
+    "number": 16,
+    "topic": "Алгоритмы и отладка",
+    "questions": [
+      "Представление целых и вещественных чисел в компьютере."
+    ]
+  },
+  {
+    "id": "algebra-1",
+    "subjectId": "algebra",
+    "number": 1,
+    "topic": "Матрицы",
+    "questions": [
+      "Понятие матрицы."
+    ]
+  },
+  {
+    "id": "algebra-2",
+    "subjectId": "algebra",
+    "number": 2,
+    "topic": "Матрицы",
+    "questions": [
+      "Линейные операции над матрицами."
+    ]
+  },
+  {
+    "id": "algebra-3",
+    "subjectId": "algebra",
+    "number": 3,
+    "topic": "Матрицы",
+    "questions": [
+      "Умножение матриц."
+    ]
+  },
+  {
+    "id": "algebra-4",
+    "subjectId": "algebra",
+    "number": 4,
+    "topic": "Перестановки и определители",
+    "questions": [
+      "Перестановки из n элементов."
+    ]
+  },
+  {
+    "id": "algebra-5",
+    "subjectId": "algebra",
+    "number": 5,
+    "topic": "Перестановки и определители",
+    "questions": [
+      "Подстановки n элементов."
+    ]
+  },
+  {
+    "id": "algebra-6",
+    "subjectId": "algebra",
+    "number": 6,
+    "topic": "Перестановки и определители",
+    "questions": [
+      "Понятие определителя порядка n."
+    ]
+  },
+  {
+    "id": "algebra-7",
+    "subjectId": "algebra",
+    "number": 7,
+    "topic": "Перестановки и определители",
+    "questions": [
+      "Свойства определителей."
+    ]
+  },
+  {
+    "id": "algebra-8",
+    "subjectId": "algebra",
+    "number": 8,
+    "topic": "Перестановки и определители",
+    "questions": [
+      "Теоремы о вычислении определителей."
+    ]
+  },
+  {
+    "id": "algebra-9",
+    "subjectId": "algebra",
+    "number": 9,
+    "topic": "Системы и обратная матрица",
+    "questions": [
+      "Формулы Крамера."
+    ]
+  },
+  {
+    "id": "algebra-10",
+    "subjectId": "algebra",
+    "number": 10,
+    "topic": "Системы и обратная матрица",
+    "questions": [
+      "Обратная матрица."
+    ]
+  },
+  {
+    "id": "algebra-11",
+    "subjectId": "algebra",
+    "number": 11,
+    "topic": "Системы и обратная матрица",
+    "questions": [
+      "Матричные уравнения."
+    ]
+  },
+  {
+    "id": "algebra-12",
+    "subjectId": "algebra",
+    "number": 12,
+    "topic": "Системы и обратная матрица",
+    "questions": [
+      "Метод Гаусса решения систем линейных уравнений."
+    ]
+  },
+  {
+    "id": "algebra-13",
+    "subjectId": "algebra",
+    "number": 13,
+    "topic": "Комплексные числа",
+    "questions": [
+      "Алгебраическая форма комплексного числа."
+    ]
+  },
+  {
+    "id": "algebra-14",
+    "subjectId": "algebra",
+    "number": 14,
+    "topic": "Комплексные числа",
+    "questions": [
+      "Комплексно сопряжённые числа."
+    ]
+  },
+  {
+    "id": "algebra-15",
+    "subjectId": "algebra",
+    "number": 15,
+    "topic": "Комплексные числа",
+    "questions": [
+      "Тригонометрическая форма комплексного числа."
+    ]
+  },
+  {
+    "id": "algebra-16",
+    "subjectId": "algebra",
+    "number": 16,
+    "topic": "Комплексные числа",
+    "questions": [
+      "Возведение комплексных чисел в степень. Извлечение корня."
+    ]
+  },
+  {
+    "id": "algebra-17",
+    "subjectId": "algebra",
+    "number": 17,
+    "topic": "Комплексные числа",
+    "questions": [
+      "Корни из единицы."
+    ]
+  },
+  {
+    "id": "algebra-18",
+    "subjectId": "algebra",
+    "number": 18,
+    "topic": "Многочлены",
+    "questions": [
+      "Операции над многочленами."
+    ]
+  },
+  {
+    "id": "algebra-19",
+    "subjectId": "algebra",
+    "number": 19,
+    "topic": "Многочлены",
+    "questions": [
+      "Деление многочленов с остатком."
+    ]
+  },
+  {
+    "id": "algebra-20",
+    "subjectId": "algebra",
+    "number": 20,
+    "topic": "Многочлены",
+    "questions": [
+      "Делимость многочленов."
+    ]
+  },
+  {
+    "id": "algebra-21",
+    "subjectId": "algebra",
+    "number": 21,
+    "topic": "Многочлены",
+    "questions": [
+      "Наибольший общий делитель многочленов."
+    ]
+  },
+  {
+    "id": "algebra-22",
+    "subjectId": "algebra",
+    "number": 22,
+    "topic": "Многочлены",
+    "questions": [
+      "Взаимно простые многочлены."
+    ]
+  },
+  {
+    "id": "algebra-23",
+    "subjectId": "algebra",
+    "number": 23,
+    "topic": "Многочлены",
+    "questions": [
+      "Теорема Безу. Схема Горнера."
+    ]
+  },
+  {
+    "id": "algebra-24",
+    "subjectId": "algebra",
+    "number": 24,
+    "topic": "Многочлены",
+    "questions": [
+      "Корни многочлена. Кратные корни."
+    ]
+  },
+  {
+    "id": "algebra-25",
+    "subjectId": "algebra",
+    "number": 25,
+    "topic": "Многочлены",
+    "questions": [
+      "Основная теорема алгебры многочленов и её следствия."
+    ]
+  },
+  {
+    "id": "algebra-26",
+    "subjectId": "algebra",
+    "number": 26,
+    "topic": "Многочлены",
+    "questions": [
+      "Формулы Виета."
+    ]
+  },
+  {
+    "id": "algebra-27",
+    "subjectId": "algebra",
+    "number": 27,
+    "topic": "Многочлены",
+    "questions": [
+      "Многочлены с действительными коэффициентами."
+    ]
+  },
+  {
+    "id": "algebra-28",
+    "subjectId": "algebra",
+    "number": 28,
+    "topic": "Многочлены",
+    "questions": [
+      "Приводимость многочленов."
+    ]
+  },
+  {
+    "id": "algebra-29",
+    "subjectId": "algebra",
+    "number": 29,
+    "topic": "Многочлены",
+    "questions": [
+      "Корни многочленов с целыми коэффициентами."
+    ]
+  },
+  {
+    "id": "algebra-30",
+    "subjectId": "algebra",
+    "number": 30,
+    "topic": "Рациональные дроби",
+    "questions": [
+      "Рациональные дроби."
+    ]
+  },
+  {
+    "id": "algebra-31",
+    "subjectId": "algebra",
+    "number": 31,
+    "topic": "Рациональные дроби",
+    "questions": [
+      "Теоремы о разложении правильной рациональной дроби в сумму простейших дробей."
+    ]
+  }
+]

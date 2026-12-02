@@ -1,9 +1,11 @@
 const state = {
   view: 'home',
-  data: { subjects: [], theory: [], tickets: [], questions: [], base: [], baseTasks: [], graphs: [], tests: [] },
+  data: { subjects: [], theory: [], tickets: [], questions: [], base: [], baseTasks: [], graphs: [], tests: [], tasks: [] },
   subject: 'all',
   topic: 'all',
   ticketFilter: 'all',
+  taskLevel: 'all',
+  taskTicket: 'all',
   randomPool: 'left',
   randomTopic: 'all',
   randomResult: null,
@@ -162,6 +164,11 @@ async function loadData() {
   const chunks = await Promise.all(theoryNames.map(name =>
     fetch(`data/theory/${name}.json`).then(r => (r.ok ? r.json() : []))));
   state.data.theory = chunks.flat();
+
+  const taskNames = ['math-tasks-1', 'math-tasks-2', 'math-tasks-3', 'math-tasks-4', 'algebra-tasks'];
+  const taskChunks = await Promise.all(taskNames.map(name =>
+    fetch(`data/${name}.json`).then(r => (r.ok ? r.json() : []))));
+  state.data.tasks = taskChunks.flat();
 }
 
 /* ---------- Shared UI ---------- */
@@ -483,6 +490,104 @@ function renderExternalTests(list) {
 
 function setPracticeKind(kind) { state.practiceKind = kind; render(); }
 
+/* ---------- Tasks (задачник) ---------- */
+const TASK_LEVELS = [
+  ['базовый', 'Базовый'],
+  ['средний', 'Средний'],
+  ['повышенный', 'Повышенный'],
+  ['олимпиадный', 'Олимпиадный'],
+];
+
+function taskSubjects() {
+  return [...new Set(state.data.tasks.map(t => t.subjectId))];
+}
+
+function taskTickets() {
+  return [...new Set(state.data.tasks
+    .filter(t => state.subject === 'all' || t.subjectId === state.subject)
+    .map(t => t.ticketNumber)
+    .filter(n => n != null))]
+    .sort((a, b) => Number(a) - Number(b));
+}
+
+function filteredTasks() {
+  return state.data.tasks
+    .filter(t => state.subject === 'all' || t.subjectId === state.subject)
+    .filter(t => state.taskLevel === 'all' || t.level === state.taskLevel)
+    .filter(t => state.taskTicket === 'all' || String(t.ticketNumber) === String(state.taskTicket))
+    .sort((a, b) => (Number(a.ticketNumber) || 0) - (Number(b.ticketNumber) || 0)
+      || String(a.id).localeCompare(String(b.id)));
+}
+
+function renderTasks() {
+  const list = filteredTasks();
+  const tickets = taskTickets();
+  const levelCount = lvl => state.data.tasks.filter(t =>
+    (state.subject === 'all' || t.subjectId === state.subject) && t.level === lvl).length;
+
+  return `
+    <h2 class="section-title">Задачник</h2>
+    <p class="hint">Подборка заданий по билетам, разбитая по уровням сложности. К каждой задаче — ответ, способ решения и похожие задачи для самостоятельного разбора. Матанализ — по сборнику Демидовича, алгебра — по подборке Беловой О.О.</p>
+    ${renderSubjectFilter()}
+    <div class="filter">
+      <button class="chip ${state.taskLevel === 'all' ? 'active' : ''}" onclick="setTaskLevel('all')">Все уровни</button>
+      ${TASK_LEVELS.map(([id, label]) => `
+        <button class="chip ${state.taskLevel === id ? 'active' : ''}" onclick="setTaskLevel('${id}')">${label} (${levelCount(id)})</button>
+      `).join('')}
+    </div>
+    ${tickets.length ? `
+      <div class="filter">
+        <button class="chip ${state.taskTicket === 'all' ? 'active' : ''}" onclick="setTaskTicket('all')">Все билеты</button>
+        ${tickets.map(n => `
+          <button class="chip ${String(state.taskTicket) === String(n) ? 'active' : ''}" onclick="setTaskTicket('${n}')">Билет ${n}</button>
+        `).join('')}
+      </div>
+    ` : ''}
+    ${list.length === 0
+      ? '<p class="empty">Для этого фильтра заданий нет. Задачник наполняется по билетам; выбери другой билет или уровень.</p>'
+      : `<div class="tasks-list">${list.map(t => renderTaskCard(t)).join('')}</div>`}
+  `;
+}
+
+function renderTaskCard(t) {
+  const sub = subjectById(t.subjectId);
+  const solved = isDone('practice', t.id);
+  const similar = t.similar || [];
+  return `
+    <details class="task-card" id="taskcard-${t.id}">
+      <summary>
+        <span class="level-badge level-${t.level}">${t.level}</span>
+        <div class="task-card-head">
+          <div class="task-card-title">${sub ? sub.title : ''}${t.ticketNumber ? ` · билет ${t.ticketNumber}` : ''} · ${t.topic}</div>
+          <div class="task-card-source">${t.source || ''}</div>
+        </div>
+      </summary>
+      <div class="task-body">
+        <label class="checkbox task-solved">
+          <input type="checkbox" ${solved ? 'checked' : ''} onchange="toggleDone('practice', '${t.id}')">
+          <span class="checkmark"></span>
+          <span>Решено</span>
+        </label>
+        <div class="practice-q">${t.problem}</div>
+        <button class="btn-mini" onclick="showAnswer('${t.id}')">Показать ответ и решение</button>
+        <div class="practice-answer" id="ans-${t.id}" style="display:none">
+          <div class="task-answer-line"><b>Ответ.</b> ${t.answer}</div>
+          <div class="task-solution"><b>Решение.</b> ${t.solution}</div>
+        </div>
+        ${similar.length ? `
+          <details class="tasks-block">
+            <summary>Похожие задачи для самостоятельного разбора (${similar.length})</summary>
+            <ol class="similar-list">${similar.map(s => `<li>${s}</li>`).join('')}</ol>
+          </details>
+        ` : ''}
+      </div>
+    </details>
+  `;
+}
+
+function setTaskLevel(id) { state.taskLevel = id; render(); }
+function setTaskTicket(id) { state.taskTicket = id; render(); }
+
 /* ---------- Progress ---------- */
 function renderProgress() {
   const all = statsFor('all');
@@ -755,6 +860,7 @@ function selectSubject(id) {
   const topics = topicsOf(id);
   if (state.topic !== 'all' && !topics.includes(state.topic)) state.topic = 'all';
   if (state.randomTopic !== 'all' && !topics.includes(state.randomTopic)) state.randomTopic = 'all';
+  state.taskTicket = 'all';
   state.randomResult = null;
   render();
 }
@@ -796,6 +902,7 @@ function render() {
     theory: renderTheory,
     tickets: renderTickets,
     practice: renderPractice,
+    tasks: renderTasks,
     notes: renderNotes,
     graphs: renderGraphs,
     random: renderRandom,

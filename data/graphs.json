@@ -1,0 +1,175 @@
+[
+  { "id": "const",  "graph": "const",  "formula": "y = C",       "category": "Алгебраические",
+    "properties": {
+      "domain": "ℝ", "range": "{C}", "parity": "чётная", "period": "—",
+      "monotonicity": "постоянна на ℝ", "zeros": "C = 0 — все x; C ≠ 0 — нет",
+      "asymptotes": "—", "derivative": "y′ = 0"
+    }
+  },
+  { "id": "linear", "graph": "linear", "formula": "y = kx + b",  "category": "Алгебраические",
+    "properties": {
+      "domain": "ℝ", "range": "ℝ", "parity": "при b = 0 — нечётная; иначе общего вида",
+      "period": "—", "monotonicity": "k > 0 — возрастает; k < 0 — убывает",
+      "zeros": "x = −b/k (при k ≠ 0)", "asymptotes": "—", "derivative": "y′ = k"
+    }
+  },
+  { "id": "x2",     "graph": "x2",     "formula": "y = x²",      "category": "Алгебраические",
+    "properties": {
+      "domain": "ℝ", "range": "[0, +∞)", "parity": "чётная", "period": "—",
+      "monotonicity": "убывает на (−∞, 0], возрастает на [0, +∞)",
+      "zeros": "x = 0 (двойной)", "asymptotes": "—", "derivative": "y′ = 2x"
+    }
+  },
+  { "id": "x3",     "graph": "x3",     "formula": "y = x³",      "category": "Алгебраические",
+    "properties": {
+      "domain": "ℝ", "range": "ℝ", "parity": "нечётная", "period": "—",
+      "monotonicity": "возрастает на ℝ", "zeros": "x = 0 (тройной)",
+      "asymptotes": "—", "derivative": "y′ = 3x²"
+    }
+  },
+  { "id": "abs",    "graph": "abs",    "formula": "y = |x|",     "category": "Алгебраические",
+    "properties": {
+      "domain": "ℝ", "range": "[0, +∞)", "parity": "чётная", "period": "—",
+      "monotonicity": "убывает на (−∞, 0], возрастает на [0, +∞)",
+      "zeros": "x = 0, точка излома", "asymptotes": "—",
+      "derivative": "sgn x (при x ≠ 0); в нуле не дифференцируема"
+    }
+  },
+  { "id": "sqrt",   "graph": "sqrt",   "formula": "y = √x",      "category": "Степенные и корни",
+    "properties": {
+      "domain": "[0, +∞)", "range": "[0, +∞)", "parity": "общего вида", "period": "—",
+      "monotonicity": "возрастает на [0, +∞)", "zeros": "x = 0",
+      "asymptotes": "—", "derivative": "y′ = 1/(2√x) при x > 0"
+    }
+  },
+  { "id": "cbrt",   "graph": "cbrt",   "formula": "y = ∛x",      "category": "Степенные и корни",
+    "properties": {
+      "domain": "ℝ", "range": "ℝ", "parity": "нечётная", "period": "—",
+      "monotonicity": "возрастает на ℝ", "zeros": "x = 0",
+      "asymptotes": "—", "derivative": "y′ = 1/(3·∛x²) при x ≠ 0"
+    }
+  },
+  { "id": "inv",    "graph": "inv",    "formula": "y = 1/x",     "category": "Степенные и корни",
+    "properties": {
+      "domain": "ℝ \\ {0}", "range": "ℝ \\ {0}", "parity": "нечётная", "period": "—",
+      "monotonicity": "убывает на (−∞, 0) и на (0, +∞) (по отдельности)",
+      "zeros": "нет", "asymptotes": "x = 0 (вертикальная), y = 0 (горизонтальная)",
+      "derivative": "y′ = −1/x² при x ≠ 0"
+    }
+  },
+  { "id": "exp",    "graph": "exp",    "formula": "y = eˣ",      "category": "Показательные и логарифмические",
+    "properties": {
+      "domain": "ℝ", "range": "(0, +∞)", "parity": "общего вида", "period": "—",
+      "monotonicity": "возрастает на ℝ", "zeros": "нет",
+      "asymptotes": "y = 0 (горизонтальная при x → −∞)",
+      "derivative": "y′ = eˣ"
+    }
+  },
+  { "id": "ln",     "graph": "ln",     "formula": "y = ln x",    "category": "Показательные и логарифмические",
+    "properties": {
+      "domain": "(0, +∞)", "range": "ℝ", "parity": "общего вида", "period": "—",
+      "monotonicity": "возрастает на (0, +∞)", "zeros": "x = 1",
+      "asymptotes": "x = 0 (вертикальная при x → 0+)",
+      "derivative": "y′ = 1/x при x > 0"
+    }
+  },
+  { "id": "sin",    "graph": "sin",    "formula": "y = sin x",   "category": "Тригонометрические",
+    "properties": {
+      "domain": "ℝ", "range": "[−1, 1]", "parity": "нечётная", "period": "T = 2π",
+      "monotonicity": "возрастает на [−π/2 + 2πk, π/2 + 2πk], убывает на [π/2 + 2πk, 3π/2 + 2πk]",
+      "zeros": "x = πk, k ∈ ℤ",
+      "asymptotes": "—", "derivative": "y′ = cos x"
+    }
+  },
+  { "id": "cos",    "graph": "cos",    "formula": "y = cos x",   "category": "Тригонометрические",
+    "properties": {
+      "domain": "ℝ", "range": "[−1, 1]", "parity": "чётная", "period": "T = 2π",
+      "monotonicity": "убывает на [2πk, π + 2πk], возрастает на [π + 2πk, 2π + 2πk]",
+      "zeros": "x = π/2 + πk, k ∈ ℤ",
+      "asymptotes": "—", "derivative": "y′ = −sin x"
+    }
+  },
+  { "id": "tan",    "graph": "tan",    "formula": "y = tan x",   "category": "Тригонометрические",
+    "properties": {
+      "domain": "ℝ \\ {π/2 + πk : k ∈ ℤ}", "range": "ℝ",
+      "parity": "нечётная", "period": "T = π",
+      "monotonicity": "возрастает на каждом интервале (−π/2 + πk, π/2 + πk)",
+      "zeros": "x = πk, k ∈ ℤ",
+      "asymptotes": "x = π/2 + πk (вертикальные)",
+      "derivative": "y′ = 1/cos²x = 1 + tan²x"
+    }
+  },
+  { "id": "cot",    "graph": "cot",    "formula": "y = cot x",   "category": "Тригонометрические",
+    "properties": {
+      "domain": "ℝ \\ {πk : k ∈ ℤ}", "range": "ℝ",
+      "parity": "нечётная", "period": "T = π",
+      "monotonicity": "убывает на каждом интервале (πk, π + πk)",
+      "zeros": "x = π/2 + πk, k ∈ ℤ",
+      "asymptotes": "x = πk (вертикальные)",
+      "derivative": "y′ = −1/sin²x = −(1 + cot²x)"
+    }
+  },
+  { "id": "arcsin", "graph": "arcsin", "formula": "y = arcsin x", "category": "Обратные тригонометрические",
+    "properties": {
+      "domain": "[−1, 1]", "range": "[−π/2, π/2]", "parity": "нечётная", "period": "—",
+      "monotonicity": "строго возрастает на [−1, 1]", "zeros": "x = 0",
+      "asymptotes": "— (значения ограничены)",
+      "derivative": "y′ = 1/√(1 − x²) при |x| < 1"
+    }
+  },
+  { "id": "arccos", "graph": "arccos", "formula": "y = arccos x", "category": "Обратные тригонометрические",
+    "properties": {
+      "domain": "[−1, 1]", "range": "[0, π]", "parity": "общего вида (arccos(−x) = π − arccos x)",
+      "period": "—", "monotonicity": "строго убывает на [−1, 1]",
+      "zeros": "x = 1", "asymptotes": "— (значения ограничены)",
+      "derivative": "y′ = −1/√(1 − x²) при |x| < 1"
+    }
+  },
+  { "id": "arctan", "graph": "arctan", "formula": "y = arctan x", "category": "Обратные тригонометрические",
+    "properties": {
+      "domain": "ℝ", "range": "(−π/2, π/2)", "parity": "нечётная", "period": "—",
+      "monotonicity": "строго возрастает на ℝ", "zeros": "x = 0",
+      "asymptotes": "y = π/2 при x → +∞, y = −π/2 при x → −∞",
+      "derivative": "y′ = 1/(1 + x²)"
+    }
+  },
+  { "id": "arccot", "graph": "arccot", "formula": "y = arccot x", "category": "Обратные тригонометрические",
+    "properties": {
+      "domain": "ℝ", "range": "(0, π)", "parity": "общего вида (arccot(−x) = π − arccot x)",
+      "period": "—", "monotonicity": "строго убывает на ℝ", "zeros": "нет",
+      "asymptotes": "y = 0 при x → +∞, y = π при x → −∞",
+      "derivative": "y′ = −1/(1 + x²)"
+    }
+  },
+  { "id": "sinh",   "graph": "sinh",   "formula": "y = sh x",    "category": "Гиперболические",
+    "properties": {
+      "domain": "ℝ", "range": "ℝ", "parity": "нечётная", "period": "—",
+      "monotonicity": "строго возрастает на ℝ", "zeros": "x = 0",
+      "asymptotes": "— (уходит в ±∞ как eˣ/2)",
+      "derivative": "y′ = ch x"
+    }
+  },
+  { "id": "cosh",   "graph": "cosh",   "formula": "y = ch x",    "category": "Гиперболические",
+    "properties": {
+      "domain": "ℝ", "range": "[1, +∞)", "parity": "чётная", "period": "—",
+      "monotonicity": "убывает на (−∞, 0], возрастает на [0, +∞); минимум y(0) = 1",
+      "zeros": "нет", "asymptotes": "—",
+      "derivative": "y′ = sh x"
+    }
+  },
+  { "id": "tanh",   "graph": "tanh",   "formula": "y = th x",    "category": "Гиперболические",
+    "properties": {
+      "domain": "ℝ", "range": "(−1, 1)", "parity": "нечётная", "period": "—",
+      "monotonicity": "строго возрастает на ℝ", "zeros": "x = 0",
+      "asymptotes": "y = 1 при x → +∞, y = −1 при x → −∞",
+      "derivative": "y′ = 1/ch²x = 1 − th²x"
+    }
+  },
+  { "id": "sign",   "graph": "sign",   "formula": "y = sgn x",   "category": "Специальные",
+    "properties": {
+      "domain": "ℝ", "range": "{−1, 0, 1}", "parity": "нечётная", "period": "—",
+      "monotonicity": "неубывающая (не строго)", "zeros": "x = 0",
+      "asymptotes": "—", "derivative": "0 при x ≠ 0; в нуле не дифференцируема; разрыв 1-го рода"
+    }
+  }
+]

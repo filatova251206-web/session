@@ -1,0 +1,114 @@
+[
+  {
+    "id": "programming-1",
+    "subjectId": "programming",
+    "ticketNumber": 1,
+    "title": "Билет 1. Понятие алгоритма и его свойства. Способы записи алгоритма",
+    "content": ""
+  },
+  {
+    "id": "programming-2",
+    "subjectId": "programming",
+    "ticketNumber": 2,
+    "title": "Билет 2. Языки программирования. Компиляция и интерпретация",
+    "content": ""
+  },
+  {
+    "id": "programming-3",
+    "subjectId": "programming",
+    "ticketNumber": 3,
+    "title": "Билет 3. Типы данных. Переменные и константы",
+    "content": ""
+  },
+  {
+    "id": "programming-4",
+    "subjectId": "programming",
+    "ticketNumber": 4,
+    "title": "Билет 4. Операции и выражения. Приоритет операций",
+    "content": ""
+  },
+  {
+    "id": "programming-5",
+    "subjectId": "programming",
+    "ticketNumber": 5,
+    "title": "Билет 5. Ветвление: условный оператор и выбор",
+    "content": ""
+  },
+  {
+    "id": "programming-6",
+    "subjectId": "programming",
+    "ticketNumber": 6,
+    "title": "Билет 6. Циклы: с предусловием, с постусловием и со счётчиком",
+    "content": ""
+  },
+  {
+    "id": "programming-7",
+    "subjectId": "programming",
+    "ticketNumber": 7,
+    "title": "Билет 7. Функции: параметры, возврат значения, область видимости",
+    "content": ""
+  },
+  {
+    "id": "programming-8",
+    "subjectId": "programming",
+    "ticketNumber": 8,
+    "title": "Билет 8. Массивы: объявление, индекс, обход",
+    "content": ""
+  },
+  {
+    "id": "programming-9",
+    "subjectId": "programming",
+    "ticketNumber": 9,
+    "title": "Билет 9. Строки и основные операции над ними",
+    "content": ""
+  },
+  {
+    "id": "programming-10",
+    "subjectId": "programming",
+    "ticketNumber": 10,
+    "title": "Билет 10. Рекурсия. База рекурсии и глубина вызовов",
+    "content": ""
+  },
+  {
+    "id": "programming-11",
+    "subjectId": "programming",
+    "ticketNumber": 11,
+    "title": "Билет 11. Линейный поиск, двоичный поиск, сортировка пузырьком",
+    "content": ""
+  },
+  {
+    "id": "programming-12",
+    "subjectId": "programming",
+    "ticketNumber": 12,
+    "title": "Билет 12. Сложность алгоритма. Оценки O, Θ, Ω на примерах",
+    "content": ""
+  },
+  {
+    "id": "programming-13",
+    "subjectId": "programming",
+    "ticketNumber": 13,
+    "title": "Билет 13. Записи и составные типы",
+    "content": ""
+  },
+  {
+    "id": "programming-14",
+    "subjectId": "programming",
+    "ticketNumber": 14,
+    "title": "Билет 14. Файлы: открытие, чтение, запись, закрытие",
+    "content": ""
+  },
+  {
+    "id": "programming-15",
+    "subjectId": "programming",
+    "ticketNumber": 15,
+    "title": "Билет 15. Ошибки: синтаксические, времени выполнения, логические. Отладка",
+    "content": ""
+  },
+  {
+    "id": "programming-16",
+    "subjectId": "programming",
+    "ticketNumber": 16,
+    "title": "Билет 16. Представление целых и вещественных чисел в компьютере",
+    "content": ""
+  }
+]

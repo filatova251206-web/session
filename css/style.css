@@ -497,6 +497,7 @@ code { font-family: ui-monospace, monospace; font-size: 0.92em; }
   border-radius: var(--radius); padding: 12px 16px;
 }
 .task-card > summary { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+.task-card.done { border-color: #86efac; background: #f0fdf4; }
 .task-card-head { flex: 1; }
 .task-card-title { font-weight: 600; }
 .task-card-source { font-size: 12px; color: var(--muted); margin-top: 2px; }
@@ -519,6 +520,7 @@ code { font-family: ui-monospace, monospace; font-size: 0.92em; }
 html[data-theme="dark"] .base-card.done,
 html[data-theme="dark"] .ticket-card.done,
 html[data-theme="dark"] .practice-card.done,
+html[data-theme="dark"] .task-card.done,
 html[data-theme="dark"] .theory-card.done {
   border-color: rgba(74, 222, 128, 0.45);
   background: rgba(34, 197, 94, 0.10);

@@ -614,7 +614,7 @@ function renderTaskCard(t) {
   const solved = isDone('practice', t.id);
   const similar = t.similar || [];
   return `
-    <details class="task-card" id="taskcard-${t.id}">
+    <details class="task-card ${solved ? 'done' : ''}" id="taskcard-${t.id}">
       <summary>
         <span class="level-badge level-${t.level}">${t.level}</span>
         <div class="task-card-head">
@@ -698,6 +698,7 @@ function randomPool() {
   if (state.randomPool === 'left') pool = pool.filter(t => ticketStatus(t.id) !== 'learned');
   if (state.randomPool === 'fresh') pool = pool.filter(t => !ticketStatus(t.id));
   if (state.randomPool === 'learning') pool = pool.filter(t => ticketStatus(t.id) === 'learning');
+  if (state.randomPool === 'learned') pool = pool.filter(t => ticketStatus(t.id) === 'learned');
   return pool;
 }
 
@@ -709,6 +710,7 @@ function renderRandom() {
     ['left', 'Не выученные'],
     ['fresh', 'Не начатые'],
     ['learning', 'Только в работе'],
+    ['learned', 'Только выученные'],
     ['all', 'Все билеты'],
   ];
   let resultHtml = '';
@@ -742,7 +744,7 @@ function renderRandom() {
 
   return `
     <h2 class="section-title">Случайный билет</h2>
-    <p class="hint">По умолчанию выпадают только невыученные. Тема сужает колоду. Отметка «выучен» сразу убирает билет из этой колоды.</p>
+    <p class="hint">Выбери колоду и тяни билет. «Только выученные» — чтобы повторить уже пройденное, «Не выученные» — по умолчанию. Тема сужает колоду.</p>
     ${progressLine(stat)}
     <div class="filter">
       ${modes.map(([id, label]) => `
